@@ -1,0 +1,83 @@
+# Packet Loss: 5%
+# Collection started: 2026-01-07T01:14:49.847208
+# Target rounds: 5
+
+01:14:49.847 -> Waiting 15 seconds before next round...
+01:14:54.788 -> ========== NEW FL ROUND ==========
+01:14:54.790 -> [1/3] Downloading global model...
+01:14:54.935 -> ✓ Model downloaded (Round 6)
+01:14:54.938 -> [2/3] Computing gradient (local training)...
+01:14:54.940 -> ✓ Gradient computed
+01:14:54.943 -> Local training completed in 1 ms
+01:14:54.946 -> [3/3] Uploading gradient...
+01:14:55.006 -> ✓ Gradient uploaded successfully
+01:14:55.006 -> {
+01:14:55.009 -> "message": "Gradient applied",
+01:14:55.011 -> "round": 7,
+01:14:55.012 -> "status": "success"
+01:14:55.012 -> }
+01:14:55.015 -> Round completed successfully!
+01:14:55.018 -> Waiting 15 seconds before next round...
+01:15:10.016 -> ========== NEW FL ROUND ==========
+01:15:10.019 -> [1/3] Downloading global model...
+01:15:12.325 -> ✓ Model downloaded (Round 7)
+01:15:12.329 -> [2/3] Computing gradient (local training)...
+01:15:12.331 -> ✓ Gradient computed
+01:15:12.334 -> Local training completed in 1 ms
+01:15:12.337 -> [3/3] Uploading gradient...
+01:15:12.402 -> ✓ Gradient uploaded successfully
+01:15:12.402 -> {
+01:15:12.405 -> "message": "Gradient applied",
+01:15:12.406 -> "round": 8,
+01:15:12.408 -> "status": "success"
+01:15:12.408 -> }
+01:15:12.411 -> Round completed successfully!
+01:15:12.414 -> Waiting 15 seconds before next round...
+01:15:27.412 -> ========== NEW FL ROUND ==========
+01:15:27.415 -> [1/3] Downloading global model...
+01:15:27.573 -> ✓ Model downloaded (Round 8)
+01:15:27.577 -> [2/3] Computing gradient (local training)...
+01:15:27.579 -> ✓ Gradient computed
+01:15:27.582 -> Local training completed in 1 ms
+01:15:27.585 -> [3/3] Uploading gradient...
+01:15:27.650 -> ✓ Gradient uploaded successfully
+01:15:27.650 -> {
+01:15:27.653 -> "message": "Gradient applied",
+01:15:27.654 -> "round": 9,
+01:15:27.656 -> "status": "success"
+01:15:27.656 -> }
+01:15:27.659 -> Round completed successfully!
+01:15:27.662 -> Waiting 15 seconds before next round...
+01:15:42.660 -> ========== NEW FL ROUND ==========
+01:15:42.663 -> [1/3] Downloading global model...
+01:15:43.152 -> ✓ Model downloaded (Round 9)
+01:15:43.156 -> [2/3] Computing gradient (local training)...
+01:15:43.158 -> ✓ Gradient computed
+01:15:43.161 -> Local training completed in 1 ms
+01:15:43.164 -> [3/3] Uploading gradient...
+01:15:44.685 -> ✓ Gradient uploaded successfully
+01:15:44.685 -> {
+01:15:44.688 -> "message": "Gradient applied",
+01:15:44.689 -> "round": 10,
+01:15:44.691 -> "status": "success"
+01:15:44.691 -> }
+01:15:44.694 -> Round completed successfully!
+01:15:44.697 -> Waiting 15 seconds before next round...
+01:15:59.694 -> ========== NEW FL ROUND ==========
+01:15:59.698 -> [1/3] Downloading global model...
+01:15:59.968 -> ✓ Model downloaded (Round 10)
+01:15:59.973 -> [2/3] Computing gradient (local training)...
+01:15:59.975 -> ✓ Gradient computed
+01:15:59.977 -> Local training completed in 1 ms
+01:15:59.980 -> [3/3] Uploading gradient...
+01:16:00.035 -> ✓ Gradient uploaded successfully
+01:16:00.035 -> {
+01:16:00.037 -> "message": "Gradient applied",
+01:16:00.038 -> "round": 11,
+01:16:00.040 -> "status": "success"
+01:16:00.040 -> }
+01:16:00.043 -> Round completed successfully!
+
+# Collection ended: 2026-01-07T01:16:00.043938
+# Rounds collected: 5
+# Average FL time: 1050.40ms
